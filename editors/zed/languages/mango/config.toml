@@ -1,0 +1,14 @@
+name = "mango"
+grammar = "ini"
+line_comments = ["# "]
+
+# No path_suffixes on purpose. A language's path_suffixes are plain suffixes,
+# not globs, so "conf" here would claim every .conf file you ever open --
+# systemd units, nginx configs -- and light them up with "unknown option"
+# errors, as well as collide with the `ini` extension.
+#
+# Directory scoping is user-side in Zed: only the `file_types` setting is
+# matched with globs. Opt in per-project instead (see the README):
+#
+#   // ~/.config/mango/.zed/settings.json
+#   { "file_types": { "mango": ["*.conf"] } }

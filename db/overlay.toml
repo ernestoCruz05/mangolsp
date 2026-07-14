@@ -1,0 +1,553 @@
+# Very horrible way of getting descriptions
+# I don't like it at all, in the future make something better? 
+# Can't think of anything that wouldn't directly interfer with the dev cycle of mao
+# Anyway, threw an LLM into this and then reviewed
+[options.animations]
+description = "Toggle for window animations. Set to 0 to disable them entirely."
+
+[options.layer_animations]
+description = "Enable animations for layer-shell surfaces like bars and launchers."
+
+[options.animation_type_open]
+description = "Animation used when a window opens."
+enumValues = ["zoom", "slide", "fade", "none"]
+
+[options.animation_type_close]
+description = "Animation used when a window closes."
+enumValues = ["zoom", "slide", "fade", "none"]
+
+[options.layer_animation_type_open]
+description = "Animation used when a layer-shell surface (bar, launcher) appears."
+enumValues = ["zoom", "slide", "none"]
+
+[options.layer_animation_type_close]
+description = "Animation used when a layer-shell surface disappears."
+enumValues = ["zoom", "slide", "none"]
+
+[options.animation_duration_open]
+description = "How long the window-open animation runs, in milliseconds."
+
+[options.animation_duration_close]
+description = "How long the window-close animation runs, in milliseconds."
+
+[options.animation_duration_move]
+description = "How long a window takes to animate to its new position when the layout moves it, in milliseconds."
+
+[options.zoom_initial_ratio]
+description = "Starting size of a zoom animation, as a fraction of the window's final size."
+
+[options.zoom_end_ratio]
+description = "Ending size of a zoom animation, as a fraction of the window's final size."
+
+[options.borderpx]
+description = "Width of window borders in pixels."
+
+[options.bordercolor]
+description = "Border color of unfocused windows."
+
+[options.rootcolor]
+description = "Background color of the root surface, visible where no window covers it."
+
+[options.border_radius]
+description = "Corner radius of window borders in pixels."
+
+[options.no_border_when_single]
+description = "Remove window borders when only one window is visible on the tag."
+
+[options.new_is_master]
+description = "Place newly opened windows at the top of the master area instead of the stack."
+
+[options.default_mfact]
+description = "Fraction of the screen given to the master area in the master-stack layout."
+
+[options.default_nmaster]
+description = "Number of windows placed in the master area by default."
+
+[options.smartgaps]
+description = "Drop gaps when only one window is visible on the tag."
+
+[options.focus_on_activate]
+description = "Automatically focus windows when they request activation."
+
+[options.sloppyfocus]
+description = "Focus follows the mouse cursor."
+
+[options.warpcursor]
+description = "Warp the cursor to the center of the window when focus changes via keyboard."
+
+[options.cursor_hide_timeout]
+description = "Hide the cursor after this many seconds of inactivity."
+
+[options.cursor_hide_on_keypress]
+description = "Hide the cursor whenever a key is pressed."
+
+[options.axis_bind_apply_timeout]
+description = "Window in milliseconds for grouping consecutive scroll events into one axis binding."
+
+[options.focus_cross_monitor]
+description = "Allow directional focus to cross monitor boundaries."
+
+[options.exchange_cross_monitor]
+description = "Allow exchanging windows across monitor boundaries."
+
+[options.focus_cross_tag]
+description = "Allow directional focus to cross into other tags."
+
+[options.view_current_to_back]
+description = "Toggling the current tag switches back to the previously viewed tag."
+
+[options.tag_carousel]
+description = "Wrap around when cycling past the first or last tag."
+
+[options.scratchpad_cross_monitor]
+description = "Share the scratchpad pool across all monitors."
+
+[options.single_scratchpad]
+description = "Only allow one scratchpad window to be visible at a time."
+
+[options.enable_floating_snap]
+description = "Snap floating windows to screen edges and to other windows."
+
+[options.snap_distance]
+description = "Maximum distance in pixels at which floating snap engages."
+
+[options.drag_tile_to_tile]
+description = "Dragging a tiled window onto another swaps their positions."
+
+[options.drag_tile_small]
+description = "Shrink a tiled window while it is being dragged."
+
+[options.drag_corner]
+description = "Which corner triggers drag-to-tile detection: 0 disables it, 1-3 select a corner, 4 auto-detects."
+
+[options.drag_warp_cursor]
+description = "Warp the cursor to the window when dragging it into a tile."
+
+[options.idleinhibit_ignore_visible]
+description = "Let clients inhibit idle even while they are not visible, e.g. background audio players."
+
+[options.xwayland_persistence]
+description = "Keep XWayland running even when no X11 clients are open. X11 apps then start without the extra delay."
+
+[options.syncobj_enable]
+description = "Enable drm_syncobj timeline support. Can reduce stutter in games. Only takes effect after a restart."
+
+[options.allow_lock_transparent]
+description = "Allow the lock screen to be transparent."
+
+[options.allow_shortcuts_inhibit]
+description = "Allow clients to inhibit compositor keyboard shortcuts."
+default = "1"
+
+[options.allow_tearing]
+description = "Global tearing control: `0` disable, `1` enable, `2` fullscreen only."
+default = "0"
+
+[options.hdr_depth]
+description = "Render bit depth for the display: `0` default, `1` HDR8, `2` HDR10."
+default = "2"
+
+[options.drag_tile_refresh_interval]
+description = "How often a tiled window redraws while being resized by dragging. Very small values can lag the application."
+
+[options.drag_floating_refresh_interval]
+description = "How often a floating window redraws while being resized by dragging. Very small values can lag the application."
+
+[options.xkb_rules_layout]
+description = "Keyboard layout code, such as `us`, `de`, or `us,de` for several at once."
+
+[options.xkb_rules_variant]
+description = "Layout variant, such as `dvorak`, `colemak`, or `intl`."
+
+[options.xkb_rules_model]
+description = "Keyboard model, such as `pc104` or `macbook`."
+
+[options.xkb_rules_options]
+description = "XKB options, such as `caps:escape` or `ctrl:nocaps`."
+
+[options.xkb_rules_rules]
+description = "XKB rules file, such as `evdev` or `base`. Usually auto-detected."
+
+[options.repeat_delay]
+description = "How long a key must be held before it starts repeating, in milliseconds."
+
+[options.repeat_rate]
+description = "How many times a held key repeats per second."
+
+[options.numlockon]
+description = "Turn NumLock on at startup."
+
+[options.tap_to_click]
+description = "Tap the trackpad to trigger a left click."
+
+[options.tap_and_drag]
+description = "Tap and hold to drag items."
+
+[options.drag_lock]
+description = "Keep a drag active after the finger lifts, until the next tap."
+
+[options.disable_while_typing]
+description = "Disable the trackpad while typing."
+
+[options.disable_trackpad]
+description = "Disable the trackpad entirely."
+
+[options.left_handed]
+description = "Swap the left and right buttons."
+
+[options.middle_button_emulation]
+description = "Emulate a middle click by pressing left and right together."
+
+[options.mouse_natural_scrolling]
+description = "Invert the mouse scrolling direction."
+
+[options.trackpad_natural_scrolling]
+description = "Invert the trackpad scrolling direction."
+
+[options.mouse_accel_profile]
+description = "Mouse pointer acceleration profile: `0` none, `1` flat, `2` adaptive."
+default = "2"
+
+[options.trackpad_accel_profile]
+description = "Trackpad pointer acceleration profile: `0` none, `1` flat, `2` adaptive."
+default = "2"
+
+[options.mouse_accel_speed]
+description = "Mouse pointer speed adjustment, from -1.0 (slowest) to 1.0 (fastest)."
+
+[options.trackpad_accel_speed]
+description = "Trackpad pointer speed adjustment, from -1.0 (slowest) to 1.0 (fastest)."
+
+[options.axis_scroll_factor]
+description = "Multiplier for mouse wheel scroll speed."
+
+[options.trackpad_scroll_factor]
+description = "Multiplier for trackpad scroll speed."
+
+[options.scroll_method]
+description = "How scrolling is detected: `1` two-finger, `2` edge, `4` button."
+default = "1"
+
+[options.scroll_button]
+description = "Mouse button used for button-scrolling, in the 272-279 evdev range."
+
+[options.send_events_mode]
+description = "Device event handling: `0` enabled, `1` disabled, `2` disabled while an external mouse is attached."
+default = "0"
+
+[options.click_method]
+description = "Trackpad click detection: `1` button areas, `2` clickfinger."
+default = "1"
+
+[options.button_map]
+description = "Which buttons 1/2/3-finger taps map to: `0` left/right/middle, `1` left/middle/right."
+default = "0"
+
+[options.swipe_min_threshold]
+description = "Minimum movement before a gesture swipe registers."
+
+[options.animation_duration_tag]
+description = "How long the tag-switch animation runs, in milliseconds."
+
+[options.animation_duration_focus]
+description = "How long the focus-change opacity transition runs, in milliseconds."
+
+[options.tag_animation_direction]
+description = "Direction of the tag-switch animation: `1` horizontal, `0` vertical."
+default = "1" 
+
+[options.animation_curve_open]
+description = "Bezier curve for the window-open animation, given as four control points."
+
+[options.animation_curve_close]
+description = "Bezier curve for the window-close animation, given as four control points."
+
+[options.animation_curve_move]
+description = "Bezier curve for the window-move animation, given as four control points."
+
+[options.animation_curve_tag]
+description = "Bezier curve for the tag-switch animation, given as four control points."
+
+[options.animation_curve_focus]
+description = "Bezier curve for the focus-change opacity transition, given as four control points."
+
+[options.animation_curve_opafadein]
+description = "Bezier curve for the fade-in opacity animation, given as four control points."
+
+[options.animation_curve_opafadeout]
+description = "Bezier curve for the fade-out opacity animation, given as four control points."
+
+[options.blur]
+description = "Enable blur behind windows."
+
+[options.blur_layer]
+description = "Enable blur behind layer-shell surfaces such as bars and docks."
+
+[options.blur_optimized]
+description = "Cache the wallpaper and blurred background. Cuts GPU use a lot. Turning it off can make rendering lag."
+
+[options.blur_params_radius]
+description = "Blur strength, as a radius in pixels."
+
+[options.blur_params_num_passes]
+description = "Number of blur passes. More passes look smoother but cost more GPU time."
+
+[options.blur_params_brightness]
+description = "Brightness adjustment applied to the blurred background."
+
+[options.blur_params_contrast]
+description = "Contrast adjustment applied to the blurred background."
+
+[options.blur_params_saturation]
+description = "Saturation adjustment applied to the blurred background."
+
+[options.blur_params_noise]
+description = "Amount of noise mixed into the blurred background."
+
+[options.shadows_size]
+description = "Size of the window shadow in pixels."
+
+[options.shadows_blur]
+description = "How soft the shadow edge is."
+
+[options.shadows_position_x]
+description = "Horizontal offset of the shadow in pixels."
+
+[options.shadows_position_y]
+description = "Vertical offset of the shadow in pixels."
+
+[options.shadowscolor]
+description = "Color of the window shadow."
+
+[options.shadow_only_floating]
+description = "Only draw shadows for floating windows. Cheaper than shadowing every window."
+
+[options.layer_shadows]
+description = "Enable shadows for layer-shell surfaces."
+
+[options.no_radius_when_single]
+description = "Drop corner rounding when only one window is visible."
+
+[options.gappih]
+description = "Horizontal gap between windows."
+
+[options.gappiv]
+description = "Vertical gap between windows."
+
+[options.gappoh]
+description = "Horizontal gap between windows and the screen edge."
+
+[options.gappov]
+description = "Vertical gap between windows and the screen edge."
+
+[options.group_bar_height]
+description = "Height of the group/tab bar used by the monocle layout."
+
+[options.group_bar_decorate_bg_color]
+description = "Background color of the group bar."
+
+[options.group_bar_decorate_focus_bg_color]
+description = "Background color of the focused entry in the group bar."
+
+[options.group_bar_decorate_focus_fg_color]
+description = "Text color of the focused entry in the group bar."
+
+[options.group_bar_decorate_padding_x]
+description = "Horizontal padding inside the group bar."
+
+[options.group_bar_decorate_padding_y]
+description = "Vertical padding inside the group bar."
+
+[options.jump_label_decorate_bg_color]
+description = "Background color of jump labels."
+
+[options.jump_label_decorate_focus_bg_color]
+description = "Background color of the focused jump label."
+
+[options.jump_label_decorate_focus_fg_color]
+description = "Text color of the focused jump label."
+
+[options.jump_label_decorate_padding_x]
+description = "Horizontal padding inside jump labels."
+
+[options.jump_label_decorate_padding_y]
+description = "Vertical padding inside jump labels."
+
+[options.focused_opacity]
+description = "Opacity of the focused window, from 0.0 to 1.0."
+
+[options.unfocused_opacity]
+description = "Opacity of unfocused windows, from 0.0 to 1.0."
+
+[options.circle_layout]
+description = "Comma-separated list of layouts that `switch_layout` cycles through, for example `tile,scroller`."
+
+[options.center_master_overspread]
+description = "In the center-tile layout, let the master window spread across the screen when there is no stack."
+
+[options.center_when_single_stack]
+description = "In the center-tile layout, center the master when only one stack window exists."
+
+[options.dwindle_split_ratio]
+description = "Ratio used when the dwindle layout creates a new split."
+
+[options.dwindle_hsplit]
+description = "For side-by-side splits, where the new window goes: `0` follow cursor, `1` right, `2` left."
+
+[options.dwindle_vsplit]
+description = "For top/bottom splits, where the new window goes: `0` follow cursor, `1` below, `2` above."
+
+[options.dwindle_smart_split]
+description = "Pick the split axis from the cursor's position inside the focused window; the new window appears on the cursor's side."
+
+[options.dwindle_smart_resize]
+description = "When dragging to resize, move the split toward the cursor no matter which side was grabbed."
+
+[options.dwindle_preserve_split]
+description = "Keep the sibling's split orientation when a window closes."
+
+[options.dwindle_manual_split]
+description = "Choose split direction manually rather than automatically."
+
+[options.dwindle_drop_simple_split]
+description = "Drag-to-tile drop preview: `1` shows a 2-zone preview matching `dwindle_split_ratio`, `0` shows 4 quadrants."
+
+[options.scroller_structs]
+description = "Width reserved at the screen sides when a scroller window uses the full ratio."
+
+[options.scroller_default_proportion]
+description = "Default width proportion for new windows in the scroller layout."
+
+[options.scroller_default_proportion_single]
+description = "Default proportion for a lone window in the scroller layout. Requires `scroller_ignore_proportion_single=0` to take effect."
+
+[options.scroller_ignore_proportion_single]
+description = "Ignore proportion adjustments when only one window is present."
+
+[options.scroller_focus_center]
+description = "Always center the focused window in the scroller layout."
+
+[options.scroller_prefer_center]
+description = "Center the focused window only when it was outside the view."
+
+[options.scroller_prefer_overspread]
+description = "Let scroller windows spread out when there is spare space."
+
+[options.scroller_proportion_preset]
+description = "Preset window widths that the scroller layout cycles through."
+
+[options.edge_scroller_pointer_focus]
+description = "Allow focusing windows that are only partially on screen."
+
+[options.edge_scroller_focus_allow_speed]
+description = "Only allow pointer focus when the pointer moves faster than this speed."
+
+[options.enable_hotarea]
+description = "Enable the screen-corner hot area that triggers overview."
+
+[options.hotarea_corner]
+description = "Which corner holds the hot area: `0` top-left, `1` top-right, `2` bottom-left, `3` bottom-right."
+default = "2"
+
+[options.hotarea_size]
+description = "Size of the hot area in pixels."
+
+[options.ov_tab_mode]
+description = "Use tab mode in the overview."
+
+[options.ov_no_resize]
+description = "Disable resizing windows while in overview mode."
+
+[options.overviewgappi]
+description = "Gap between windows in overview mode."
+
+[options.overviewgappo]
+description = "Gap between windows and the screen edge in overview mode."
+
+[options.animation_fade_in]
+description = "Enable the fade-in effect when windows appear."
+
+[options.animation_fade_out]
+description = "Enable the fade-out effect when windows disappear."
+
+[options.fadein_begin_opacity]
+description = "Opacity a fade-in animation starts from."
+
+[options.fadeout_begin_opacity]
+description = "Opacity a fade-out animation starts from."
+
+[options.shadows]
+description = "Enable window shadows."
+
+[options.focuscolor]
+description = "Border color of the focused window."
+
+[options.urgentcolor]
+description = "Border color of windows marked urgent."
+
+[options.dropcolor]
+description = "Color marking where a dragged window will drop."
+
+[options.splitcolor]
+description = "Border color of the split target in the manual dwindle layout."
+
+[options.maximizescreencolor]
+description = "Border color of windows maximized to the screen."
+
+[options.scratchpadcolor]
+description = "Border color of scratchpad windows."
+
+[options.globalcolor]
+description = "Border color of windows marked global."
+
+[options.overlaycolor]
+description = "Border color of windows marked overlay."
+
+[options.cursor_size]
+description = "Size of the mouse cursor in pixels."
+
+[options.cursor_theme]
+description = "Name of the mouse cursor theme, such as `Adwaita`."
+
+[options.scratchpad_width_ratio]
+description = "Width of a scratchpad window as a fraction of the screen."
+
+[options.scratchpad_height_ratio]
+description = "Height of a scratchpad window as a fraction of the screen."
+
+[options.group_bar_decorate_fg_color]
+description = "Text color of the group bar."
+
+[options.group_bar_decorate_border_color]
+description = "Border color of the group bar."
+
+[options.group_bar_decorate_border_width]
+description = "Border width of the group bar."
+
+[options.group_bar_decorate_corner_radius]
+description = "Corner radius of the group bar."
+
+[options.group_bar_decorate_font_desc]
+description = "Font used in the group bar, such as `monospace Bold 16`."
+
+[options.jump_label_decorate_fg_color]
+description = "Text color of jump labels."
+
+[options.jump_label_decorate_border_color]
+description = "Border color of jump labels."
+
+[options.jump_label_decorate_border_width]
+description = "Border width of jump labels."
+
+[options.jump_label_decorate_corner_radius]
+description = "Corner radius of jump labels."
+
+[options.jump_label_decorate_font_desc]
+description = "Font used for jump labels, such as `monospace Bold 16`."
+
+[options.keymode]
+description = "Key mode (submap) that subsequent `bind` lines belong to. The `setkeymode` action switches the active mode at runtime."
+default = "default"
+
+[options.tablet_map_to_mon]
+description = "Monitor that tablet input is mapped to, matched against the monitor name."

@@ -1,0 +1,28 @@
+{
+  "name": "mangolsp",
+  "displayName": "mango config",
+  "description": "Language support for mango (mangowm) config files",
+  "version": "0.1.0",
+  "publisher": "ernestoCruz05",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ernestoCruz05/mangolsp"
+  },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Programming Languages"],
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "languages": [
+      {
+        "id": "mango",
+        "aliases": ["mango config"],
+        "filenamePatterns": ["**/.config/mango/**/*.conf", "/etc/mango/*.conf"],
+        "configuration": "./language-configuration.json"
+      }
+    ]
+  },
+  "dependencies": {
+    "vscode-languageclient": "^9.0.1"
+  }
+}

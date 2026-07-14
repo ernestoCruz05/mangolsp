@@ -1,0 +1,6 @@
+/mangolsp
+*.vsix
+node_modules/
+editors/zed/target/
+editors/zed/extension.wasm
+editors/zed/grammars/

@@ -1,0 +1,1809 @@
+{
+  "mangoCommit": "5aab9f57e5eef00e4251fa1e7afdf87d9b01ee95",
+  "options": [
+    {
+      "name": "keymode",
+      "type": "string",
+      "structField": "keymode",
+      "sourceLine": 1365
+    },
+    {
+      "name": "animations",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "animations",
+      "sourceLine": 1367
+    },
+    {
+      "name": "layer_animations",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "layer_animations",
+      "sourceLine": 1369
+    },
+    {
+      "name": "animation_type_open",
+      "type": "string",
+      "structField": "animation_type_open",
+      "sourceLine": 1371
+    },
+    {
+      "name": "animation_type_close",
+      "type": "string",
+      "structField": "animation_type_close",
+      "sourceLine": 1375
+    },
+    {
+      "name": "layer_animation_type_open",
+      "type": "string",
+      "structField": "layer_animation_type_open",
+      "sourceLine": 1379
+    },
+    {
+      "name": "layer_animation_type_close",
+      "type": "string",
+      "structField": "layer_animation_type_close",
+      "sourceLine": 1383
+    },
+    {
+      "name": "animation_fade_in",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "animation_fade_in",
+      "sourceLine": 1387
+    },
+    {
+      "name": "animation_fade_out",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "animation_fade_out",
+      "sourceLine": 1389
+    },
+    {
+      "name": "tag_animation_direction",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "HORIZONTAL",
+      "structField": "tag_animation_direction",
+      "sourceLine": 1391
+    },
+    {
+      "name": "zoom_initial_ratio",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "0.4f",
+      "structField": "zoom_initial_ratio",
+      "sourceLine": 1393
+    },
+    {
+      "name": "zoom_end_ratio",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "0.8f",
+      "structField": "zoom_end_ratio",
+      "sourceLine": 1395
+    },
+    {
+      "name": "fadein_begin_opacity",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0.5f",
+      "structField": "fadein_begin_opacity",
+      "sourceLine": 1397
+    },
+    {
+      "name": "fadeout_begin_opacity",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0.5f",
+      "structField": "fadeout_begin_opacity",
+      "sourceLine": 1399
+    },
+    {
+      "name": "animation_duration_move",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 50000
+      },
+      "default": "500",
+      "structField": "animation_duration_move",
+      "sourceLine": 1401
+    },
+    {
+      "name": "animation_duration_open",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 50000
+      },
+      "default": "400",
+      "structField": "animation_duration_open",
+      "sourceLine": 1403
+    },
+    {
+      "name": "animation_duration_tag",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 50000
+      },
+      "default": "300",
+      "structField": "animation_duration_tag",
+      "sourceLine": 1405
+    },
+    {
+      "name": "animation_duration_close",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 50000
+      },
+      "default": "300",
+      "structField": "animation_duration_close",
+      "sourceLine": 1407
+    },
+    {
+      "name": "animation_duration_focus",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 50000
+      },
+      "default": "0",
+      "structField": "animation_duration_focus",
+      "sourceLine": 1409
+    },
+    {
+      "name": "animation_curve_move",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_move",
+      "sourceLine": 1411
+    },
+    {
+      "name": "animation_curve_open",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_open",
+      "sourceLine": 1421
+    },
+    {
+      "name": "animation_curve_tag",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_tag",
+      "sourceLine": 1431
+    },
+    {
+      "name": "animation_curve_close",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_close",
+      "sourceLine": 1440
+    },
+    {
+      "name": "animation_curve_focus",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_focus",
+      "sourceLine": 1450
+    },
+    {
+      "name": "animation_curve_opafadein",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_opafadein",
+      "sourceLine": 1460
+    },
+    {
+      "name": "animation_curve_opafadeout",
+      "type": "float_array",
+      "arrayLen": 4,
+      "structField": "animation_curve_opafadeout",
+      "sourceLine": 1470
+    },
+    {
+      "name": "scroller_structs",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "20",
+      "structField": "scroller_structs",
+      "sourceLine": 1480
+    },
+    {
+      "name": "scroller_default_proportion",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "0.9f",
+      "structField": "scroller_default_proportion",
+      "sourceLine": 1482
+    },
+    {
+      "name": "scroller_default_proportion_single",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "1.0f",
+      "structField": "scroller_default_proportion_single",
+      "sourceLine": 1484
+    },
+    {
+      "name": "scroller_ignore_proportion_single",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "scroller_ignore_proportion_single",
+      "sourceLine": 1486
+    },
+    {
+      "name": "scroller_focus_center",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "scroller_focus_center",
+      "sourceLine": 1488
+    },
+    {
+      "name": "scroller_prefer_center",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "scroller_prefer_center",
+      "sourceLine": 1490
+    },
+    {
+      "name": "scroller_prefer_overspread",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "scroller_prefer_overspread",
+      "sourceLine": 1492
+    },
+    {
+      "name": "edge_scroller_pointer_focus",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "edge_scroller_pointer_focus",
+      "sourceLine": 1494
+    },
+    {
+      "name": "edge_scroller_focus_allow_speed",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "0.0f",
+      "structField": "edge_scroller_focus_allow_speed",
+      "sourceLine": 1496
+    },
+    {
+      "name": "focus_cross_monitor",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "focus_cross_monitor",
+      "sourceLine": 1498
+    },
+    {
+      "name": "exchange_cross_monitor",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "exchange_cross_monitor",
+      "sourceLine": 1500
+    },
+    {
+      "name": "scratchpad_cross_monitor",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "scratchpad_cross_monitor",
+      "sourceLine": 1502
+    },
+    {
+      "name": "focus_cross_tag",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "focus_cross_tag",
+      "sourceLine": 1504
+    },
+    {
+      "name": "view_current_to_back",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "view_current_to_back",
+      "sourceLine": 1506
+    },
+    {
+      "name": "blur",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "blur",
+      "sourceLine": 1508
+    },
+    {
+      "name": "blur_layer",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "blur_layer",
+      "sourceLine": 1510
+    },
+    {
+      "name": "blur_optimized",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "blur_optimized",
+      "sourceLine": 1512
+    },
+    {
+      "name": "border_radius",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "0",
+      "structField": "border_radius",
+      "sourceLine": 1514
+    },
+    {
+      "name": "blur_params_num_passes",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 10
+      },
+      "default": "1",
+      "structField": "blur_params.num_passes",
+      "sourceLine": 1516
+    },
+    {
+      "name": "blur_params_radius",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "5",
+      "structField": "blur_params.radius",
+      "sourceLine": 1518
+    },
+    {
+      "name": "blur_params_noise",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0.02f",
+      "structField": "blur_params.noise",
+      "sourceLine": 1520
+    },
+    {
+      "name": "blur_params_brightness",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0.9f",
+      "structField": "blur_params.brightness",
+      "sourceLine": 1522
+    },
+    {
+      "name": "blur_params_contrast",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0.9f",
+      "structField": "blur_params.contrast",
+      "sourceLine": 1524
+    },
+    {
+      "name": "blur_params_saturation",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1.2f",
+      "structField": "blur_params.saturation",
+      "sourceLine": 1526
+    },
+    {
+      "name": "shadows",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "shadows",
+      "sourceLine": 1528
+    },
+    {
+      "name": "shadow_only_floating",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "shadow_only_floating",
+      "sourceLine": 1530
+    },
+    {
+      "name": "layer_shadows",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "layer_shadows",
+      "sourceLine": 1532
+    },
+    {
+      "name": "shadows_size",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "10",
+      "structField": "shadows_size",
+      "sourceLine": 1534
+    },
+    {
+      "name": "shadows_blur",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "15.0f",
+      "structField": "shadows_blur",
+      "sourceLine": 1536
+    },
+    {
+      "name": "shadows_position_x",
+      "type": "int",
+      "range": {
+        "min": -1000,
+        "max": 1000
+      },
+      "default": "0",
+      "structField": "shadows_position_x",
+      "sourceLine": 1538
+    },
+    {
+      "name": "shadows_position_y",
+      "type": "int",
+      "range": {
+        "min": -1000,
+        "max": 1000
+      },
+      "default": "0",
+      "structField": "shadows_position_y",
+      "sourceLine": 1540
+    },
+    {
+      "name": "single_scratchpad",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "single_scratchpad",
+      "sourceLine": 1542
+    },
+    {
+      "name": "xwayland_persistence",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "xwayland_persistence",
+      "sourceLine": 1544
+    },
+    {
+      "name": "syncobj_enable",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "syncobj_enable",
+      "sourceLine": 1546
+    },
+    {
+      "name": "tag_carousel",
+      "type": "int",
+      "default": "0",
+      "structField": "tag_carousel",
+      "sourceLine": 1548
+    },
+    {
+      "name": "drag_tile_refresh_interval",
+      "type": "float",
+      "range": {
+        "min": 1,
+        "max": 16
+      },
+      "default": "8.0f",
+      "structField": "drag_tile_refresh_interval",
+      "sourceLine": 1550
+    },
+    {
+      "name": "drag_floating_refresh_interval",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "8.0f",
+      "structField": "drag_floating_refresh_interval",
+      "sourceLine": 1552
+    },
+    {
+      "name": "allow_tearing",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "TEARING_DISABLED",
+      "structField": "allow_tearing",
+      "sourceLine": 1554
+    },
+    {
+      "name": "hdr_depth",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "MANGO_RENDER_BIT_DEPTH_10",
+      "structField": "hdr_depth",
+      "sourceLine": 1556
+    },
+    {
+      "name": "allow_shortcuts_inhibit",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "SHORTCUTS_INHIBIT_ENABLE",
+      "structField": "allow_shortcuts_inhibit",
+      "sourceLine": 1558
+    },
+    {
+      "name": "allow_lock_transparent",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "allow_lock_transparent",
+      "sourceLine": 1560
+    },
+    {
+      "name": "no_border_when_single",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "no_border_when_single",
+      "sourceLine": 1562
+    },
+    {
+      "name": "no_radius_when_single",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "no_radius_when_single",
+      "sourceLine": 1564
+    },
+    {
+      "name": "snap_distance",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 99999
+      },
+      "default": "30",
+      "structField": "snap_distance",
+      "sourceLine": 1566
+    },
+    {
+      "name": "enable_floating_snap",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "enable_floating_snap",
+      "sourceLine": 1568
+    },
+    {
+      "name": "drag_tile_to_tile",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "drag_tile_to_tile",
+      "sourceLine": 1570
+    },
+    {
+      "name": "drag_tile_small",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "drag_tile_small",
+      "sourceLine": 1572
+    },
+    {
+      "name": "swipe_min_threshold",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 1000
+      },
+      "default": "1",
+      "structField": "swipe_min_threshold",
+      "sourceLine": 1574
+    },
+    {
+      "name": "focused_opacity",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1.0f",
+      "structField": "focused_opacity",
+      "sourceLine": 1576
+    },
+    {
+      "name": "unfocused_opacity",
+      "type": "float",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1.0f",
+      "structField": "unfocused_opacity",
+      "sourceLine": 1578
+    },
+    {
+      "name": "xkb_rules_rules",
+      "type": "string",
+      "structField": "xkb_rules_rules",
+      "sourceLine": 1580
+    },
+    {
+      "name": "xkb_rules_model",
+      "type": "string",
+      "structField": "xkb_rules_model",
+      "sourceLine": 1584
+    },
+    {
+      "name": "xkb_rules_layout",
+      "type": "string",
+      "structField": "xkb_rules_layout",
+      "sourceLine": 1588
+    },
+    {
+      "name": "xkb_rules_variant",
+      "type": "string",
+      "structField": "xkb_rules_variant",
+      "sourceLine": 1592
+    },
+    {
+      "name": "xkb_rules_options",
+      "type": "string",
+      "structField": "xkb_rules_options",
+      "sourceLine": 1596
+    },
+    {
+      "name": "scroller_proportion_preset",
+      "type": "unknown",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "structField": "scroller_proportion_preset",
+      "sourceLine": 1600
+    },
+    {
+      "name": "circle_layout",
+      "type": "unknown",
+      "structField": "circle_layout",
+      "sourceLine": 1663
+    },
+    {
+      "name": "new_is_master",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "new_is_master",
+      "sourceLine": 1731
+    },
+    {
+      "name": "default_mfact",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 0.9
+      },
+      "default": "0.55f",
+      "structField": "default_mfact",
+      "sourceLine": 1733
+    },
+    {
+      "name": "default_nmaster",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 1000
+      },
+      "default": "1",
+      "structField": "default_nmaster",
+      "sourceLine": 1735
+    },
+    {
+      "name": "center_master_overspread",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "center_master_overspread",
+      "sourceLine": 1737
+    },
+    {
+      "name": "center_when_single_stack",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "center_when_single_stack",
+      "sourceLine": 1739
+    },
+    {
+      "name": "dwindle_vsplit",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "1",
+      "structField": "dwindle_vsplit",
+      "sourceLine": 1741
+    },
+    {
+      "name": "dwindle_hsplit",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "1",
+      "structField": "dwindle_hsplit",
+      "sourceLine": 1743
+    },
+    {
+      "name": "dwindle_preserve_split",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "dwindle_preserve_split",
+      "sourceLine": 1745
+    },
+    {
+      "name": "dwindle_smart_split",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "dwindle_smart_split",
+      "sourceLine": 1747
+    },
+    {
+      "name": "dwindle_smart_resize",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "dwindle_smart_resize",
+      "sourceLine": 1749
+    },
+    {
+      "name": "dwindle_drop_simple_split",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "dwindle_drop_simple_split",
+      "sourceLine": 1751
+    },
+    {
+      "name": "dwindle_manual_split",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "dwindle_manual_split",
+      "sourceLine": 1753
+    },
+    {
+      "name": "dwindle_split_ratio",
+      "type": "float",
+      "range": {
+        "min": 0.05,
+        "max": 0.95
+      },
+      "default": "0.5f",
+      "structField": "dwindle_split_ratio",
+      "sourceLine": 1755
+    },
+    {
+      "name": "hotarea_size",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 1000
+      },
+      "default": "10",
+      "structField": "hotarea_size",
+      "sourceLine": 1757
+    },
+    {
+      "name": "hotarea_corner",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 3
+      },
+      "default": "BOTTOM_LEFT",
+      "structField": "hotarea_corner",
+      "sourceLine": 1759
+    },
+    {
+      "name": "enable_hotarea",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "enable_hotarea",
+      "sourceLine": 1761
+    },
+    {
+      "name": "ov_tab_mode",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "ov_tab_mode",
+      "sourceLine": 1763
+    },
+    {
+      "name": "ov_no_resize",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "ov_no_resize",
+      "sourceLine": 1765
+    },
+    {
+      "name": "overviewgappi",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "5",
+      "structField": "overviewgappi",
+      "sourceLine": 1767
+    },
+    {
+      "name": "overviewgappo",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "30",
+      "structField": "overviewgappo",
+      "sourceLine": 1769
+    },
+    {
+      "name": "cursor_hide_timeout",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 36000
+      },
+      "default": "0",
+      "structField": "cursor_hide_timeout",
+      "sourceLine": 1771
+    },
+    {
+      "name": "cursor_hide_on_keypress",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "cursor_hide_on_keypress",
+      "sourceLine": 1773
+    },
+    {
+      "name": "axis_bind_apply_timeout",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "100",
+      "structField": "axis_bind_apply_timeout",
+      "sourceLine": 1775
+    },
+    {
+      "name": "focus_on_activate",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "focus_on_activate",
+      "sourceLine": 1777
+    },
+    {
+      "name": "numlockon",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "numlockon",
+      "sourceLine": 1779
+    },
+    {
+      "name": "idleinhibit_ignore_visible",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "idleinhibit_ignore_visible",
+      "sourceLine": 1781
+    },
+    {
+      "name": "sloppyfocus",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "sloppyfocus",
+      "sourceLine": 1783
+    },
+    {
+      "name": "warpcursor",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "warpcursor",
+      "sourceLine": 1785
+    },
+    {
+      "name": "drag_corner",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 4
+      },
+      "default": "3",
+      "structField": "drag_corner",
+      "sourceLine": 1787
+    },
+    {
+      "name": "drag_warp_cursor",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "drag_warp_cursor",
+      "sourceLine": 1789
+    },
+    {
+      "name": "smartgaps",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "smartgaps",
+      "sourceLine": 1791
+    },
+    {
+      "name": "repeat_rate",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 1000
+      },
+      "default": "25",
+      "structField": "repeat_rate",
+      "sourceLine": 1793
+    },
+    {
+      "name": "repeat_delay",
+      "type": "int",
+      "range": {
+        "min": 1,
+        "max": 20000
+      },
+      "default": "600",
+      "structField": "repeat_delay",
+      "sourceLine": 1795
+    },
+    {
+      "name": "disable_trackpad",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "disable_trackpad",
+      "sourceLine": 1797
+    },
+    {
+      "name": "tap_to_click",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "tap_to_click",
+      "sourceLine": 1799
+    },
+    {
+      "name": "tap_and_drag",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "tap_and_drag",
+      "sourceLine": 1801
+    },
+    {
+      "name": "drag_lock",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "drag_lock",
+      "sourceLine": 1803
+    },
+    {
+      "name": "mouse_natural_scrolling",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "mouse_natural_scrolling",
+      "sourceLine": 1805
+    },
+    {
+      "name": "trackpad_natural_scrolling",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "trackpad_natural_scrolling",
+      "sourceLine": 1807
+    },
+    {
+      "name": "cursor_size",
+      "type": "int",
+      "range": {
+        "min": 4,
+        "max": 512
+      },
+      "default": "24",
+      "structField": "cursor_size",
+      "sourceLine": 1809
+    },
+    {
+      "name": "cursor_theme",
+      "type": "string",
+      "structField": "cursor_theme",
+      "sourceLine": 1811
+    },
+    {
+      "name": "group_bar_decorate_font_desc",
+      "type": "string",
+      "structField": "groupbardata.font_desc",
+      "sourceLine": 1813
+    },
+    {
+      "name": "group_bar_decorate_fg_color",
+      "type": "color",
+      "sourceLine": 1815
+    },
+    {
+      "name": "group_bar_decorate_bg_color",
+      "type": "color",
+      "sourceLine": 1827
+    },
+    {
+      "name": "group_bar_decorate_focus_fg_color",
+      "type": "color",
+      "sourceLine": 1839
+    },
+    {
+      "name": "group_bar_decorate_focus_bg_color",
+      "type": "color",
+      "sourceLine": 1851
+    },
+    {
+      "name": "group_bar_decorate_border_color",
+      "type": "color",
+      "sourceLine": 1863
+    },
+    {
+      "name": "group_bar_decorate_border_width",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "4",
+      "structField": "groupbardata.border_width",
+      "sourceLine": 1875
+    },
+    {
+      "name": "group_bar_decorate_corner_radius",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "5",
+      "structField": "groupbardata.corner_radius",
+      "sourceLine": 1877
+    },
+    {
+      "name": "group_bar_decorate_padding_x",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "0",
+      "structField": "groupbardata.padding_x",
+      "sourceLine": 1879
+    },
+    {
+      "name": "group_bar_decorate_padding_y",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "0",
+      "structField": "groupbardata.padding_y",
+      "sourceLine": 1881
+    },
+    {
+      "name": "jump_label_decorate_font_desc",
+      "type": "string",
+      "structField": "jumplabeldata.font_desc",
+      "sourceLine": 1883
+    },
+    {
+      "name": "jump_label_decorate_fg_color",
+      "type": "color",
+      "sourceLine": 1885
+    },
+    {
+      "name": "jump_label_decorate_bg_color",
+      "type": "color",
+      "sourceLine": 1897
+    },
+    {
+      "name": "jump_label_decorate_focus_fg_color",
+      "type": "color",
+      "sourceLine": 1909
+    },
+    {
+      "name": "jump_label_decorate_focus_bg_color",
+      "type": "color",
+      "sourceLine": 1921
+    },
+    {
+      "name": "jump_label_decorate_border_color",
+      "type": "color",
+      "sourceLine": 1933
+    },
+    {
+      "name": "jump_label_decorate_border_width",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "4",
+      "structField": "jumplabeldata.border_width",
+      "sourceLine": 1945
+    },
+    {
+      "name": "jump_label_decorate_corner_radius",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "5",
+      "structField": "jumplabeldata.corner_radius",
+      "sourceLine": 1947
+    },
+    {
+      "name": "jump_label_decorate_padding_x",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "10",
+      "structField": "jumplabeldata.padding_x",
+      "sourceLine": 1949
+    },
+    {
+      "name": "jump_label_decorate_padding_y",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 100
+      },
+      "default": "10",
+      "structField": "jumplabeldata.padding_y",
+      "sourceLine": 1951
+    },
+    {
+      "name": "disable_while_typing",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "1",
+      "structField": "disable_while_typing",
+      "sourceLine": 1953
+    },
+    {
+      "name": "left_handed",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "left_handed",
+      "sourceLine": 1955
+    },
+    {
+      "name": "middle_button_emulation",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "0",
+      "structField": "middle_button_emulation",
+      "sourceLine": 1957
+    },
+    {
+      "name": "mouse_accel_profile",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "LIBINPUT_CONFIG_ACCEL_PROFILE_ADAPTIVE",
+      "structField": "mouse_accel_profile",
+      "sourceLine": 1959
+    },
+    {
+      "name": "mouse_accel_speed",
+      "type": "float",
+      "range": {
+        "min": -1,
+        "max": 1
+      },
+      "default": "0.0",
+      "structField": "mouse_accel_speed",
+      "sourceLine": 1961
+    },
+    {
+      "name": "trackpad_accel_profile",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "LIBINPUT_CONFIG_ACCEL_PROFILE_ADAPTIVE",
+      "structField": "trackpad_accel_profile",
+      "sourceLine": 1963
+    },
+    {
+      "name": "trackpad_accel_speed",
+      "type": "float",
+      "range": {
+        "min": -1,
+        "max": 1
+      },
+      "default": "0.0",
+      "structField": "trackpad_accel_speed",
+      "sourceLine": 1965
+    },
+    {
+      "name": "scroll_method",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 4
+      },
+      "default": "LIBINPUT_CONFIG_SCROLL_2FG",
+      "structField": "scroll_method",
+      "sourceLine": 1967
+    },
+    {
+      "name": "scroll_button",
+      "type": "int",
+      "range": {
+        "min": 272,
+        "max": 279
+      },
+      "default": "274",
+      "structField": "scroll_button",
+      "sourceLine": 1969
+    },
+    {
+      "name": "click_method",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "LIBINPUT_CONFIG_CLICK_METHOD_BUTTON_AREAS",
+      "structField": "click_method",
+      "sourceLine": 1971
+    },
+    {
+      "name": "send_events_mode",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 2
+      },
+      "default": "LIBINPUT_CONFIG_SEND_EVENTS_ENABLED",
+      "structField": "send_events_mode",
+      "sourceLine": 1973
+    },
+    {
+      "name": "button_map",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1
+      },
+      "default": "LIBINPUT_CONFIG_TAP_MAP_LRM",
+      "structField": "button_map",
+      "sourceLine": 1975
+    },
+    {
+      "name": "axis_scroll_factor",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 10
+      },
+      "default": "1.0",
+      "structField": "axis_scroll_factor",
+      "sourceLine": 1977
+    },
+    {
+      "name": "tablet_map_to_mon",
+      "type": "string",
+      "structField": "tablet_map_to_mon",
+      "sourceLine": 1979
+    },
+    {
+      "name": "trackpad_scroll_factor",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 10
+      },
+      "default": "1.0",
+      "structField": "trackpad_scroll_factor",
+      "sourceLine": 1983
+    },
+    {
+      "name": "gappih",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "5",
+      "structField": "gappih",
+      "sourceLine": 1985
+    },
+    {
+      "name": "gappiv",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "5",
+      "structField": "gappiv",
+      "sourceLine": 1987
+    },
+    {
+      "name": "gappoh",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "10",
+      "structField": "gappoh",
+      "sourceLine": 1989
+    },
+    {
+      "name": "gappov",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 1000
+      },
+      "default": "10",
+      "structField": "gappov",
+      "sourceLine": 1991
+    },
+    {
+      "name": "scratchpad_width_ratio",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "0.8f",
+      "structField": "scratchpad_width_ratio",
+      "sourceLine": 1993
+    },
+    {
+      "name": "scratchpad_height_ratio",
+      "type": "float",
+      "range": {
+        "min": 0.1,
+        "max": 1
+      },
+      "default": "0.9f",
+      "structField": "scratchpad_height_ratio",
+      "sourceLine": 1995
+    },
+    {
+      "name": "borderpx",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 200
+      },
+      "default": "4",
+      "structField": "borderpx",
+      "sourceLine": 1997
+    },
+    {
+      "name": "group_bar_height",
+      "type": "int",
+      "range": {
+        "min": 0,
+        "max": 500
+      },
+      "default": "50",
+      "structField": "group_bar_height",
+      "sourceLine": 1999
+    },
+    {
+      "name": "rootcolor",
+      "type": "color",
+      "sourceLine": 2001
+    },
+    {
+      "name": "shadowscolor",
+      "type": "color",
+      "sourceLine": 2014
+    },
+    {
+      "name": "bordercolor",
+      "type": "color",
+      "sourceLine": 2025
+    },
+    {
+      "name": "dropcolor",
+      "type": "color",
+      "sourceLine": 2036
+    },
+    {
+      "name": "splitcolor",
+      "type": "color",
+      "sourceLine": 2047
+    },
+    {
+      "name": "focuscolor",
+      "type": "color",
+      "sourceLine": 2058
+    },
+    {
+      "name": "maximizescreencolor",
+      "type": "color",
+      "sourceLine": 2069
+    },
+    {
+      "name": "urgentcolor",
+      "type": "color",
+      "sourceLine": 2081
+    },
+    {
+      "name": "scratchpadcolor",
+      "type": "color",
+      "sourceLine": 2092
+    },
+    {
+      "name": "globalcolor",
+      "type": "color",
+      "sourceLine": 2104
+    },
+    {
+      "name": "overlaycolor",
+      "type": "color",
+      "sourceLine": 2115
+    }
+  ],
+  "actions": [
+    "focusstack",
+    "groupfocus",
+    "focusdir",
+    "groupjoin",
+    "groupleave",
+    "focusid",
+    "incnmaster",
+    "setmfact",
+    "zoom",
+    "exchange_client",
+    "exchange_stack_client",
+    "toggleglobal",
+    "toggleoverview",
+    "togglejump",
+    "set_proportion",
+    "switch_proportion_preset",
+    "viewtoleft",
+    "viewtoright",
+    "tagsilent",
+    "tagtoleft",
+    "tagtoright",
+    "killclient",
+    "centerwin",
+    "focuslast",
+    "toggle_trackpad_enable",
+    "setoption",
+    "setkeymode",
+    "switch_keyboard_layout",
+    "setlayout",
+    "switch_layout",
+    "togglefloating",
+    "togglefullscreen",
+    "togglefakefullscreen",
+    "toggleoverlay",
+    "minimized",
+    "restore_minimized",
+    "toggle_scratchpad",
+    "toggle_render_border",
+    "focusmon",
+    "tagmon",
+    "incgaps",
+    "togglegaps",
+    "chvt",
+    "spawn",
+    "spawn_shell",
+    "spawn_on_empty",
+    "quit",
+    "create_virtual_output",
+    "destroy_all_virtual_output",
+    "moveresize",
+    "togglemaximizescreen",
+    "viewtoleft_have_client",
+    "viewtoright_have_client",
+    "reload_config",
+    "load_config_file",
+    "tag",
+    "view",
+    "viewcrossmon",
+    "tagcrossmon",
+    "toggletag",
+    "toggleview",
+    "comboview",
+    "smartmovewin",
+    "smartresizewin",
+    "resizewin",
+    "movewin",
+    "toggle_named_scratchpad",
+    "disable_monitor",
+    "enable_monitor",
+    "toggle_monitor",
+    "sleep_monitor",
+    "wakeup_monitor",
+    "sleep_toggle_monitor",
+    "scroller_stack",
+    "toggle_all_floating",
+    "dwindle_toggle_split_direction",
+    "dwindle_split_horizontal",
+    "dwindle_split_vertical"
+  ]
+}

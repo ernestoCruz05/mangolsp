@@ -1,0 +1,28 @@
+id = "mango"
+name = "mango config"
+description = "Language support for mango (mangowm) config files"
+version = "0.1.0"
+schema_version = 1
+authors = ["Ernesto Cruz"]
+repository = "https://github.com/ernestoCruz05/mangolsp"
+
+[lib]
+kind = "Rust"
+version = "0.7.0"
+
+# mango's config format is INI-shaped (key=value, '#' comments, no sections), so
+# an existing grammar covers highlighting and we avoid maintaining our own.
+# Zed fetches grammars from git, which rules out shipping one in this repo.
+# Pinned to the commit Zed's own `ini` extension uses.
+#
+# One known mismatch: mango treats '#' as a comment only at column 0
+# (parse_config.h:3097), while the grammar accepts it anywhere. An indented '#'
+# therefore highlights as a comment even though mango parses it as a config
+# line. Diagnostics come from mangolsp and stay correct either way.
+[grammars.ini]
+repository = "https://github.com/justinmk/tree-sitter-ini"
+commit = "e4018b5176132b4f3c5d6e61cea383f42288d0f5"
+
+[language_servers.mangolsp]
+name = "mangolsp"
+language = "mango"
