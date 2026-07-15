@@ -8,9 +8,9 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       rust-overlay,
+      ...
     }:
     let
       systems = [
